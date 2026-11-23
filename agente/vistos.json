@@ -133,7 +133,7 @@
   "fecha": "2026-11-03",
   "url": "https://www.youtube.com/watch?v=9JbBq-du8RA",
   "avisado": true,
-  "estado": "avisado"
+  "estado": "no_procesado"
  },
  "HNtw6qwZGyo": {
   "canal": "Dan Fuentes",
@@ -141,7 +141,7 @@
   "fecha": "2026-11-05",
   "url": "https://www.youtube.com/watch?v=HNtw6qwZGyo",
   "avisado": true,
-  "estado": "avisado"
+  "estado": "no_procesado"
  },
  "1Zqm5_VrQNM": {
   "canal": "Dan Fuentes",
